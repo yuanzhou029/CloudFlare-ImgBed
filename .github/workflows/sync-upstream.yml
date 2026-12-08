@@ -4,7 +4,7 @@ permissions:
   contents: write
   actions: write
   issues: write
-  workflows: write
+  workflows: write   # 关键：允许同步 workflow 文件
 
 on:
   schedule:
